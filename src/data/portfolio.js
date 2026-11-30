@@ -2,7 +2,8 @@ export const profile = {
   name: 'Balakrishna Bandana', role: 'Node.js Backend Developer', experience: '1.1 years',
   company: 'SARTech Easy Solutions Pvt. Ltd.', email: 'bandanabalakrishna5@gmail.com',
   github: 'https://github.com/bandanabalakrishna5-dot', linkedin: 'https://www.linkedin.com/in/your-linkedin-username',
-  resumeUrl: '/Balakrishna-Bandana-Resume.pdf'
+  // Vite provides the correct path for both localhost and GitHub Pages project sites.
+  resumeUrl: `${import.meta.env.BASE_URL}Balakrishna-Bandana-Resume.pdf`
 }
 
 export const skills = ['Node.js', 'Express.js', 'JavaScript', 'MySQL', 'MongoDB', 'Redis', 'REST APIs', 'JWT', 'Git', 'GitHub', 'Postman', 'PM2', 'SendGrid']
