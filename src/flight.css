@@ -1,0 +1,2 @@
+/* Lightweight travel accent; no image asset or external request is required. */
+.flight-path{position:absolute;z-index:2;right:32%;top:20%;color:#a9c7ff;opacity:.72;filter:drop-shadow(0 0 12px #467cf5);pointer-events:none}.flight-path svg{transform:rotate(25deg)}.project{display:flex;flex-direction:column}.project-link{display:flex;align-items:center;gap:7px;margin-top:auto;padding-top:20px;color:var(--blue);text-decoration:none;font-weight:700;font-size:.88rem}.project-link svg{margin:0;color:currentColor}@media(max-width:480px){.flight-path{right:10%;top:17%}}
